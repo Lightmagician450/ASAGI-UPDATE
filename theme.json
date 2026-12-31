@@ -1,0 +1,17 @@
+{
+  "theme_name": "Sakura",
+  "theme_version": "1.0.0",
+  "colors": {
+    "bg": "0E090C",
+    "panel": "191015",
+    "input": "24161E",
+    "border": "3B2230",
+    "sakura": "F48FB1",
+    "rose": "FF80AB",
+    "deep": "FF4081",
+    "text": "FFF5F8",
+    "muted": "C49AA9",
+    "ok": "4ADE80",
+    "off": "FB7185"
+  }
+}
